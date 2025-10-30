@@ -1,0 +1,6 @@
+{"Product":"A","Region":"North","Sales":100}
+{"Product":"B","Region":"North","Sales":150}
+{"Product":"A","Region":"South","Sales":200}
+{"Product":"B","Region":"South","Sales":250}
+{"Product":"A","Region":"East","Sales":300}
+{"Product":"B","Region":"East","Sales":350}
